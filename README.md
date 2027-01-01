@@ -52,6 +52,7 @@ npx skills add reknottycat/qwen-briefing-starter --skill add-to-briefing -a code
 | [运行维护](docs/operations.md) | 设置、重建、状态、备份与凭据轮换 |
 | [验收](docs/acceptance.md) | 自动化检查、HTTP 验收、平台与设备验收 |
 | [已知限制](docs/known-limitations.md) | 容量、会话、超时、单进程与平台边界 |
+| [验证地图](docs/verification-map.md) | 版本绑定的测试入口、正反例与未自动验证的边界 |
 | [贡献指南](CONTRIBUTING.md) · [安全报告](SECURITY.md) · [变更记录](CHANGELOG.md) | 协作与维护 |
 
 代码使用 [MIT 许可证](LICENSE)。Qwen、Gmail 和 Codex 为各自提供方的产品；本仓库是独立集成项目。
